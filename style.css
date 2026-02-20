@@ -1,0 +1,12 @@
+body {
+  padding-top: 70px;
+}
+
+/* img */
+.profile-img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Marzuka Zannat - Portfolio</title>
+
+    <!-- bootstrap  cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+    rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+   
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+    />
+
+    <!-- brand -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css"
+      integrity="sha512-DJLNx+VLY4aEiEQFjiawXaiceujj5GA7lIY8CHCIGQCBPfsEG0nGz1edb4Jvw1LR7q031zS5PpPqFuPA8ihlRA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+
+
+
+  <body class="bg-dark text-white">
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="icons/logo.png" alt="logo" width="45" />
+        </a>
+
+        <!-- hamburger button (mobile) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <!--ms-auto = Push menu to right -->
+          <ul class="navbar-nav ms-auto align-items-center gap-2 mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn btn-outline-info" href="#" download>Resume <i class="fa-solid fa-download"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- banner -->
+    <section id="home" class="d-flex align-items-center my-5">
+      <div class="container py-5">
+
+        <div class="row align-items-center">
+          <!-- Left text -->
+          <!-- small screen col-12 
+          large screen col-7 -->
+          <div class="col-12 col-lg-7">
+            <h1 class="text-info fw-bold display-4 mb-1">HI !</h1>
+            <h1 class="text-info fw-bold display-4 mb-3">I'M MARZUKA ZANNAT</h1>
+
+            <p class="text-white mb-2">
+              Web Developer || React Developer || Programmer
+            </p>
+
+            <p class="text-white mb-4 col-12 col-lg-9">
+              I am an enthusiastic JavaScript developer. I am learning framework for the
+              frontend and the backend. I know Basic PHP and MySQL.
+            </p>
+
+            <div class="d-flex gap-3 flex-wrap">
+              <a href="#" class="text-white fs-4"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="text-white fs-4"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#" class="text-white fs-4"><i class="fa-brands fa-youtube"></i></a>
+
+              <a class="btn btn-outline-info" href="#" download>Resume <i class="fa-solid fa-download"></i></a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-5 mt-5 ">
+            <img
+                  src="images/placeholder_female.jpg" alt="Profile Image" class="profile-img"
+                />
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- portfolio -->
+    <section id="portfolio" class="py-5 bg-black">
+      <div class="container">
+        <h2 class="text-center text-white mb-5">Portfolio</h2>
+
+        <!-- no1 -->
+        <div class="row border border-secondary rounded p-3 mb-4">
+          <!-- left -->
+          <div class="col-12 col-md-5 mb-3">
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="projects-img/Travel-Search.png" class="d-block w-100" alt="Trave">
+                </div>
+                <div class="carousel-item active">
+                  <img src="projects-img/Travel-Search.png" class="d-block w-100" alt="Trave">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- right -->
+          <div class="col-12 col-md-7">
+            <h5 class="text-info">
+              University
+              <i class="fa-brands fa-css3-alt"></i>
+              <i class="fa-regular fa-file-code"></i>
+            </h5>
+            <p class="text-white small">
+              This is a Travel service Agency website. Users can login via Facebook sign-in,
+              Google Sign-in and also Can Create a New Account for use the services.
+            </p>
+            <ul class="text-white small">
+              <li>User can choose the perfect vehicle as he/she wants</li>
+              <li>User can also see his/her current location</li>
+              <li>Firebase authentication is used in this website</li>
+              <li>User can Login via Google, Facebook, Github and create account</li>
+            </ul>
+            <!-- Components > Badge -->
+            <div class="d-flex  gap-2 mt-3">
+              <span class="badge bg-secondary">React</span>
+              <span class="badge bg-secondary">Firebase</span>
+              <span class="badge bg-secondary">HTML</span>
+              <span class="badge bg-secondary">CSS</span>
+              <span class="badge bg-secondary">NODE</span>
+            </div>
+          </div>
+
+        </div>
+
+         <!-- no2 -->
+        <div class="row border border-secondary rounded p-3 mb-4">
+          <!-- left -->
+          <div class="col-12 col-md-5 mb-3">
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="projects-img/Travel-Search.png" class="d-block w-100" alt="Trave">
+                </div>
+                <div class="carousel-item active">
+                  <img src="projects-img/Travel-Search.png" class="d-block w-100" alt="Trave">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- right -->
+          <div class="col-12 col-md-7">
+            <h5 class="text-info">
+              University
+              <i class="fa-brands fa-css3-alt"></i>
+              <i class="fa-regular fa-file-code"></i>
+            </h5>
+            <p class="text-white small">
+              This is a Travel service Agency website. Users can login via Facebook sign-in,
+              Google Sign-in and also Can Create a New Account for use the services.
+            </p>
+            <ul class="text-white small">
+              <li>User can choose the perfect vehicle as he/she wants</li>
+              <li>User can also see his/her current location</li>
+              <li>Firebase authentication is used in this website</li>
+              <li>User can Login via Google, Facebook, Github and create account</li>
+            </ul>
+            <!-- Components > Badge -->
+            <div class="d-flex  gap-2 mt-3">
+              <span class="badge bg-secondary">React</span>
+              <span class="badge bg-secondary">Firebase</span>
+              <span class="badge bg-secondary">HTML</span>
+              <span class="badge bg-secondary">CSS</span>
+              <span class="badge bg-secondary">NODE</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    
+
+    <!-- expertise -->
+    <section id="skills" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-7">
+
+            <h5 class="text-white mb-2">Expertise:</h5>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="badge bg-secondary">React.js</span>
+              <span class="badge bg-secondary">Javascript</span>
+              <span class="badge bg-secondary">node.js</span>
+              <span class="badge bg-secondary">Firebase</span>
+              <span class="badge bg-secondary">Express.js</span>
+              <span class="badge bg-secondary">HTML</span>
+              <span class="badge bg-secondary">Bootstrap</span>
+              <span class="badge bg-secondary">MongoDB</span>
+            </div>
+
+            <h5 class="text-white mb-2">Comfortable:</h5>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="badge bg-secondary">SQL</span>
+              <span class="badge bg-secondary">Redux</span>
+              <span class="badge bg-secondary">Socket.io</span>
+              <span class="badge bg-secondary">AWS</span>
+              <span class="badge bg-secondary">Docker</span>
+              <span class="badge bg-secondary">TypeScript</span>
+              <span class="badge bg-secondary">Next.js</span>
+            </div>
+
+            <h5 class="text-white mb-2">Familiar:</h5>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="badge bg-secondary">C++</span>
+              <span class="badge bg-secondary">Python</span>
+              <span class="badge bg-secondary">Spring Boot</span>
+              <span class="badge bg-secondary">Networking</span>
+            </div>
+
+            <h5 class="text-white mb-2">Tools:</h5>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge bg-secondary">VS CODE</span>
+              <span class="badge bg-secondary">JIRA</span>
+              <span class="badge bg-secondary">Trello</span>
+              <span class="badge bg-secondary">Git</span>
+            </div>
+
+          </div>
+
+          <!-- education -->
+          <div class="col-12 col-lg-5 d-flex align-items-center justify-content-center mt-5 ">
+            <div class="text-center">
+              <h3 class="text-info fw-bold mb-4">My Education</h3>
+              <p class="text-white">B.Sc in Computer Science & Engineering,</p>
+              <p class="text-white">Rajshahi University of Engineering & Technology</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- contact -->
+    <section id="contact" class="py-5 bg-black">
+      <div class="container">
+        <h2 class="text-center text-white mb-5">Contact with Me</h2>
+
+        <div class="row justify-content-center">
+          <div class="col-12 col-sm-10 col-md-7 col-lg-5">
+
+            <form>
+              <div class="mb-3">
+                <label for="examplecontactName" class="form-label text-white">Name</label>
+                <input type="text" class="form-control bg-dark text-white" id="exampleInputname" aria-describedby="nameHelp">
+              </div>
+
+              <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Email address</label>
+                <input type="email" class="form-control bg-dark text-white" id="exampleInputEmail1" aria-describedby="emailHelp">
+                <div id="emailHelp" class="form-text text-secondary">We'll never share your email with anyone else.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label text-white">Message</label>
+                <input type="text" class="form-control bg-dark text-white" id="exampleInputmessage" aria-describedby="messageHelp">
+              </div>
+
+              <div class="d-grid">
+                <button type="submit" class="btn btn-secondary">Send</button>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- footer -->
+    <footer class="bg-dark border-top border-secondary py-4">
+      <div class="container text-center">
+        <p class="text-secondary small ">Copyright 2021 </p>
+        <p class="text-secondary small "> RUET</p>
+        <div class="d-flex justify-content-center gap-3">
+          <a href="#" class="text-secondary fs-5"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="text-secondary fs-5"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" class="text-secondary fs-5"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- scrip file cdn JS -->
+     <!-- <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script> -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
